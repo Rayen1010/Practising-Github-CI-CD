@@ -1,5 +1,8 @@
 - unit tests check one function on its own, function by function IN ISOLATION
 
+PROBLEMATIC:
+a test works only if someone runs it, HOW TO MAKE RUN ON EVERY PUSH, EVEN WHEN I FORGET?
+
 - "Unit tests are part of the Continuous Integration process. They allow us to verify that individual functions or components behave as expected, independently of the rest of the application.
 
 In a GitHub Actions workflow, whenever a developer pushes code or opens a pull request, we can automatically trigger unit tests.
