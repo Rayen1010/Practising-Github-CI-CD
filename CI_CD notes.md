@@ -14,6 +14,8 @@ HOW??
 ---> first, the ci.yaml file:
 0. WHAT IS YAML ?
 ---> Just settings/instructions written in lines of names and values, and the indenting says what belongs inside what
+---> EACH YAML FILE is a GITHUB WORKFLOW, Each YAML file in .github/workflows/ defines a separate workflow.
+---> ! THE GITHUB WORKFLOWS ARE EXECUTED USING GITHUB ACTIONS 
 
 1. creating a file in the repo called ci.yaml
    - Inside that file:
