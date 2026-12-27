@@ -41,6 +41,9 @@ HOW??
            3. Keep a server running 
            4. Manually execute the tests after each push 
 ---> Github provides the execution environement 
+
+4. Rmq: who pays?
+---> it's free in github !
                  
 
 
