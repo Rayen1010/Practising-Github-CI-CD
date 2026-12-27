@@ -2,6 +2,7 @@
 
 PROBLEMATIC:
 a test works only if someone runs it, HOW TO MAKE RUN ON EVERY PUSH, EVEN WHEN I FORGET?
+---> U deliever the process of applying the tests to a server that works 24/24 and never forgets 
 
 - "Unit tests are part of the Continuous Integration process. They allow us to verify that individual functions or components behave as expected, independently of the rest of the application.
 
