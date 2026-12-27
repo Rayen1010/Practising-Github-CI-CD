@@ -12,13 +12,16 @@ I don't have to set one up, the code lives in github, GitHub Actions provides Gi
 
 HOW??
 ---> first, the ci.yaml file:
+0. WHAT IS YAML ?
+---> Just settings/instructions written in lines of names and values, and the indenting says what belongs inside what
+
 1. creating a file in the repo called ci.yaml
    - Inside that file:
         - Describe the work I want Github to automate:
             1. Set up Python environment
             2. Install dependencies
             3. Run unit tests 
-            4. Build the application
+            4. Build the application            
 
 2. Essentially, write downn the instructions, I don't need to execute them myself:
 - When I push changes:
