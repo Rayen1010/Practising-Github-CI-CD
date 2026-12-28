@@ -1,3 +1,6 @@
+Continuous Integration: CI (the check)
+------------------------------------------------------------
+
 PROBLEMATIC:
 a test works only if someone runs it, HOW TO MAKE RUN ON EVERY PUSH, EVEN WHEN I FORGET?
 ---> U deliever the process of applying the tests to a server that works 24/24 and never forgets 
@@ -50,6 +53,37 @@ HOW??
 
 - Each step uses an action someone wrote, or runs a command 
 (uses, run)
+
+
+Continuous Deplyoment: CD (handles the publish/shipping)
+------------------------------------------------------------
+- CI finds the bugs, but never stops them
+- It's the shipping phase !
+- Problematic: how to make sure only code that passed through the CI goes live ?
+- Problem: without CD, the product publishes wherever goes into the main branch, weherever the test say 
+---> The check and the publish are TWO SEPERATE THINGS, running side by side and NOTHING CONNECTS THEM 
+
+Solution: ---> taking publishing away from github pages (it's a free website hosting. It takes files from repo and publishes them as a website, at an address like [https://](https://<username>.github.io/<repo-name>/))
+
+and give it to the workflow which knows what the tests say 
+
+WHEN WE PUBLISH? WHAT IS CONTINUOUS DEPLOYEMENT REALLY?
+---> The site/product goes live from the second job that only runs when the tests pass. That's Continuous Deployement
+
+
+Continuous Delievry: 
+---------------------------------------------------------------
+
+It's basically Continuous Deployment but choosing when 
+so the difference is:
+
+CD        ---> the changes go live at anytime
+CDelievry ---> the changes go live at a chosen time by the developer
+
+
+
+
+
 
                  
 
