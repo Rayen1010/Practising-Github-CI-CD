@@ -44,6 +44,13 @@ HOW??
 
 4. Rmq: who pays?
 ---> it's free in github !
+
+5. Every workflow works like this:
+- On an event, it runs jobs, and each job GETS A FRESH RUNNER
+
+- Each step uses an action someone wrote, or runs a command 
+(uses, run)
+
                  
 
 
